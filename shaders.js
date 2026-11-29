@@ -33,6 +33,8 @@ window.SHADER_MANIFEST = [
     files: ['teletransportador.shader', 'teleporter.shader'] },
   { repo: 'obs-retro-tv', label: 'Emblema', label_en: 'Emblem', type: 'stinger',
     files: ['emblema.shader', 'emblem.shader'] },
+  { repo: 'obs-retro-tv', label: 'Caja de voz K2I', label_en: 'K2I voice box', type: 'continuous',
+    files: ['k2i-voicebox.shader'] },
 
   { repo: 'obs-kr36', label: 'Títulos voladores', label_en: 'Flying titles', type: 'sequence', duration: 8,
     files: ['titulos-voladores.shader', 'flying-titles.shader'] },
