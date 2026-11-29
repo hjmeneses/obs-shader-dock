@@ -59,6 +59,8 @@ window.SHADER_MANIFEST = [
 
   { repo: 'light-trace', label: 'Trazo de luz (plugin)', label_en: 'Light Trace (plugin)', type: 'sequence', duration: 3,
     kinds: ['light_trace_filter'] },
+  { repo: 'live-glass', label: 'Vidrio vivo (plugin)', label_en: 'Live Glass (plugin)', type: 'continuous',
+    kinds: ['live_glass_filter'] },
 
   { repo: 'obs-shader-dock', label: 'Perspectiva', label_en: 'Perspective', type: 'corners',
     files: ['perspectiva.shader', 'perspective.shader'] },
