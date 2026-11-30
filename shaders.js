@@ -67,6 +67,8 @@ window.SHADER_MANIFEST = [
     kinds: ['light_trace_filter'] },
   { repo: 'live-glass', label: 'Vidrio vivo (plugin)', label_en: 'Live Glass (plugin)', type: 'continuous',
     kinds: ['live_glass_filter'] },
+  { repo: 'jjanamorphic-lens', label: 'JJAnamorphic Lens (plugin)', label_en: 'JJAnamorphic Lens (plugin)',
+    type: 'sequence', duration: 4, kinds: ['jjanamorphic_lens_filter'] },
 
   { repo: 'obs-shader-dock', label: 'Perspectiva', label_en: 'Perspective', type: 'corners',
     files: ['perspectiva.shader', 'perspective.shader'] },
