@@ -22,6 +22,8 @@ window.SHADER_MANIFEST = [
     files: ['canon.shader', 'gun-barrel.shader'] },
   { repo: 'obs-loving-spies', label: 'Sangre', label_en: 'Blood', type: 'sequence', duration: 4,
     files: ['sangre.shader', 'blood.shader'] },
+  { repo: 'obs-loving-spies', label: 'Sangre (transición)', label_en: 'Blood (transition)', type: 'stinger',
+    files: ['sangre-transicion.shader', 'blood-transition.shader'] },
   { repo: 'obs-loving-spies', label: 'Títulos con siluetas', label_en: 'Silhouette titles', type: 'continuous',
     files: ['titulos.shader', 'silhouette-titles.shader'] },
 
