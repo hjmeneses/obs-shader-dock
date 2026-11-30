@@ -58,6 +58,10 @@ window.SHADER_MANIFEST = [
     files: ['trazo-de-luz.shader', 'light-trace.shader'] },
   { repo: 'obs-modern-tv', label: 'Gargantúa', label_en: 'Gargantua', type: 'continuous',
     files: ['gargantua.shader'] },
+  { repo: 'obs-modern-tv', label: 'Hongo', label_en: 'Fungus', type: 'sequence', duration: 10,
+    files: ['hongo.shader', 'fungus.shader'] },
+  { repo: 'obs-modern-tv', label: 'Hongo (transición)', label_en: 'Fungus (transition)', type: 'stinger',
+    files: ['hongo-transicion.shader', 'fungus-transition.shader'] },
 
   { repo: 'light-trace', label: 'Trazo de luz (plugin)', label_en: 'Light Trace (plugin)', type: 'sequence', duration: 3,
     kinds: ['light_trace_filter'] },
