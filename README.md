@@ -62,6 +62,12 @@ No necesita servidor web ni internet: es un archivo local sin dependencias.
 
 Edita `shaders.js` y agrega una línea con el nombre del archivo, la etiqueta, el tipo (`sequence`, `continuous` o `stinger`) y, para secuencias, la duración por defecto.
 
+`shaders.js` es la fuente de verdad del catálogo; no hace falta tocar otros repos:
+
+- El workflow **Catalog** valida el catálogo (`node tools/check-catalog.mjs shaders.js`).
+- [shader-dock](https://github.com/hjmeneses/shader-dock) regenera su `data/shaders.json` solo: a diario o, si existe el secreto `CATALOG_DISPATCH_TOKEN`, al momento del push.
+- Cada pack de shaders corre la misma verificación y falla si tiene un `.shader` que no está aquí. Los que no deben salir en el dock van en `.catalog-ignore` del pack.
+
 ## Archivos
 
 | Archivo | Qué es |
@@ -101,7 +107,7 @@ The UI is available in Spanish and English (ES/EN selector; the first time it fo
 
 Install: enable the WebSocket server in OBS (**Tools → WebSocket Server Settings**), then add `file:///…/obs-shader-dock/index.html` under **View → Docks → Custom Browser Docks**. On first launch it asks for host, port and password; with *Remember* checked they are saved in the dock's local storage (plain text, local profile only). No web server, no internet, no dependencies.
 
-To support another shader, add a line to `shaders.js`.
+To support another shader, add a line to `shaders.js`. It is the single source of truth: shader-dock regenerates its `data/shaders.json` automatically, and every shader pack fails its **Catalog** check if it ships a `.shader` missing from this list (list exceptions in the pack's `.catalog-ignore`).
 
 ### macOS and Linux
 
