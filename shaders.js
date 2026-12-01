@@ -62,6 +62,8 @@ window.SHADER_MANIFEST = [
     files: ['hongo.shader', 'fungus.shader'] },
   { repo: 'obs-modern-tv', label: 'Hongo (transición)', label_en: 'Fungus (transition)', type: 'stinger',
     files: ['hongo-transicion.shader', 'fungus-transition.shader'] },
+  { repo: 'obs-modern-tv', label: 'Lluvia digital', label_en: 'Digital rain', type: 'continuous',
+    files: ['lluvia-digital.shader', 'digital-rain.shader'] },
 
   { repo: 'light-trace', label: 'Trazo de luz (plugin)', label_en: 'Light Trace (plugin)', type: 'sequence', duration: 3,
     kinds: ['light_trace_filter'] },
