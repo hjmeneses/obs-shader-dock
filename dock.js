@@ -165,7 +165,6 @@
       remember: $('f-remember').checked,
     }, true);
   });
-  $('f-cancel').addEventListener('click', () => $('dlg').close());
   $('f-forget').addEventListener('click', () => {
     forget('conn');
     session = null;
@@ -211,7 +210,7 @@
         ws.call('GetInputList'),
         ws.call('GetGroupList').catch(() => ({ groups: [] })),
       ]);
-      sceneNames = scenes.scenes.slice().reverse().map((s) => s.sceneName);   // en el orden de OBS
+      sceneNames = scenes.scenes.toReversed().map((s) => s.sceneName);   // en el orden de OBS
       groupNames = groups.groups || [];
       live.program = scenes.currentProgramSceneName || null;
       live.preview = scenes.currentPreviewSceneName || null;   // null si el modo estudio está apagado
@@ -373,7 +372,7 @@
     const geoList = forTab(true);
     updateCounts(fxList.length, geoList.length);
     // La escena en vivo primero, luego la de vista previa (sort es estable: lo demás no cambia de orden)
-    const visible = (tab === 'geo' ? geoList : fxList).slice().sort((a, b) => rank(a) - rank(b));
+    const visible = (tab === 'geo' ? geoList : fxList).toSorted((a, b) => rank(a) - rank(b));
     // La marca solo sirve si distingue algo: si todo lo visible está al aire, no se pone
     const mark = !visible.every((i) => rank(i) === 0);
     if (!visible.length) {
