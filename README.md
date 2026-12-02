@@ -60,13 +60,10 @@ No necesita servidor web ni internet: es un archivo local sin dependencias.
 
 ## Agregar un shader nuevo
 
-Edita `shaders.js` y agrega una línea con el nombre del archivo, la etiqueta, el tipo (`sequence`, `continuous` o `stinger`) y, para secuencias, la duración por defecto.
+El catálogo vive en [shader-dock](https://github.com/hjmeneses/shader-dock): agrega el shader en su `data/shaders.json` (nombre del archivo, etiqueta, tipo `sequence`, `continuous`, `stinger` o `corners` y, para secuencias, la duración por defecto). **No edites `shaders.js` aquí:** se genera desde esa lista.
 
-`shaders.js` es la fuente de verdad del catálogo; no hace falta tocar otros repos:
-
-- El workflow **Catalog** valida el catálogo (`node tools/check-catalog.mjs shaders.js`).
-- [shader-dock](https://github.com/hjmeneses/shader-dock) regenera su `data/shaders.json` solo: a diario o, si existe el secreto `CATALOG_DISPATCH_TOKEN`, al momento del push.
-- Cada pack de shaders corre la misma verificación y falla si tiene un `.shader` que no está aquí. Los que no deben salir en el dock van en `.catalog-ignore` del pack.
+- El workflow **Catalog Sync** regenera `shaders.js` y lo sube: a diario, a mano desde *Actions* o al momento si shader-dock tiene el secreto `CATALOG_DISPATCH_TOKEN`. En local: `node ../shader-dock/tools/shaders-js.mjs ../shader-dock/data/shaders.json shaders.js`.
+- Cada pack de shaders (y este repo, por su shader de perspectiva) corre el workflow **Catalog**, que falla si tiene un `.shader` que no está en la lista. Los que no deben salir en el dock van en `.catalog-ignore` del pack. Agrega primero la entrada en el catálogo y después sube el shader al pack.
 
 ## Archivos
 
@@ -76,7 +73,7 @@ Edita `shaders.js` y agrega una línea con el nombre del archivo, la etiqueta, e
 | `dock.js` | Búsqueda de filtros, controles y conexión |
 | `obsws.js` | Cliente mínimo de obs-websocket 5 (sin dependencias) |
 | `i18n.js` | Textos en español e inglés |
-| `shaders.js` | Lista de shaders reconocidos |
+| `shaders.js` | Lista de shaders reconocidos, generada desde `shader-dock/data/shaders.json` |
 
 Requiere OBS 28 o posterior (obs-websocket 5 integrado) y el plugin [obs-shaderfilter](https://github.com/exeldro/obs-shaderfilter).
 
@@ -107,7 +104,7 @@ The UI is available in Spanish and English (ES/EN selector; the first time it fo
 
 Install: enable the WebSocket server in OBS (**Tools → WebSocket Server Settings**), then add `file:///…/obs-shader-dock/index.html` under **View → Docks → Custom Browser Docks**. On first launch it asks for host, port and password; with *Remember* checked they are saved in the dock's local storage (plain text, local profile only). No web server, no internet, no dependencies.
 
-To support another shader, add a line to `shaders.js`. It is the single source of truth: shader-dock regenerates its `data/shaders.json` automatically, and every shader pack fails its **Catalog** check if it ships a `.shader` missing from this list (list exceptions in the pack's `.catalog-ignore`).
+To support another shader, add it to shader-dock's `data/shaders.json`, the single source of truth of the catalog. Don't edit `shaders.js` here: the **Catalog Sync** workflow regenerates it from that list, and every shader pack fails its **Catalog** check if it ships a `.shader` missing from the list (exceptions go in the pack's `.catalog-ignore`).
 
 ### macOS and Linux
 

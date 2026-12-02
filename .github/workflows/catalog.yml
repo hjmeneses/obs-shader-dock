@@ -1,0 +1,17 @@
+name: Catalog
+
+# Falla si un .shader de este repo no está en el catálogo de shader-dock (data/shaders.json),
+# o si el catálogo lista un archivo que ya no existe aquí.
+# Para excluir un shader del dock, agrégalo a .catalog-ignore.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    uses: hjmeneses/shader-dock/.github/workflows/catalog-check.yml@main

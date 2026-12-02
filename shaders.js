@@ -1,3 +1,7 @@
+// GENERADO desde shader-dock/data/shaders.json con tools/shaders-js.mjs: no lo edites aquí.
+// GENERATED from shader-dock/data/shaders.json by tools/shaders-js.mjs: do not edit here.
+// https://github.com/hjmeneses/shader-dock/blob/main/data/shaders.json
+//
 // Shaders propios que reconoce el dock, por nombre de archivo (sin importar la carpeta).
 // Own shaders the dock recognizes, by file name (whatever the folder).
 //
@@ -10,68 +14,40 @@
 //
 // "files" incluye la versión en español y la de la carpeta en/. "duration" es el valor por
 // defecto del shader, por si el filtro no lo tiene guardado en sus ajustes.
-// "files" lists the Spanish file and the one in the en/ folder. "duration" is the shader
-// default, used when the filter has not stored it.
-//
-// "kinds" reconoce filtros nativos (plugins) por su tipo de filtro, en lugar de un archivo.
-// Deben usar los mismos ajustes: progress (0..100), auto_play y duration.
-// "kinds" matches native filters (plugins) by filter kind instead of a file; they must use
-// the same settings: progress (0..100), auto_play and duration.
+// "kinds" reconoce filtros nativos (plugins) por su tipo de filtro, en lugar de un archivo;
+// deben usar los mismos ajustes: progress (0..100), auto_play y duration.
 window.SHADER_MANIFEST = [
-  { repo: 'obs-loving-spies', label: 'Cañón', label_en: 'Gun barrel', type: 'sequence', duration: 10,
-    files: ['canon.shader', 'gun-barrel.shader'] },
-  { repo: 'obs-loving-spies', label: 'Sangre', label_en: 'Blood', type: 'sequence', duration: 4,
-    files: ['sangre.shader', 'blood.shader'] },
-  { repo: 'obs-loving-spies', label: 'Sangre (transición)', label_en: 'Blood (transition)', type: 'stinger',
-    files: ['sangre-transicion.shader', 'blood-transition.shader'] },
-  { repo: 'obs-loving-spies', label: 'Títulos con siluetas', label_en: 'Silhouette titles', type: 'continuous',
-    files: ['titulos.shader', 'silhouette-titles.shader'] },
+  { repo: 'obs-loving-spies', label: 'Cañón', label_en: 'Gun barrel', type: 'sequence', duration: 10, files: ['canon.shader', 'gun-barrel.shader'] },
+  { repo: 'obs-loving-spies', label: 'Sangre', label_en: 'Blood', type: 'sequence', duration: 4, files: ['sangre.shader', 'blood.shader'] },
+  { repo: 'obs-loving-spies', label: 'Sangre (transición)', label_en: 'Blood (transition)', type: 'stinger', files: ['sangre-transicion.shader', 'blood-transition.shader'] },
+  { repo: 'obs-loving-spies', label: 'Títulos con siluetas', label_en: 'Silhouette titles', type: 'continuous', files: ['titulos.shader', 'silhouette-titles.shader'] },
 
-  { repo: 'obs-retro-tv', label: 'Túnel del tiempo', label_en: 'Time tunnel', type: 'sequence', duration: 8,
-    files: ['tunel.shader', 'time-tunnel.shader'] },
-  { repo: 'obs-retro-tv', label: 'Dimensión', label_en: 'Dimension', type: 'sequence', duration: 10,
-    files: ['dimension.shader'] },
-  { repo: 'obs-retro-tv', label: 'Teletransportador', label_en: 'Teleporter', type: 'sequence', duration: 5,
-    files: ['teletransportador.shader', 'teleporter.shader'] },
-  { repo: 'obs-retro-tv', label: 'Emblema', label_en: 'Emblem', type: 'stinger',
-    files: ['emblema.shader', 'emblem.shader'] },
-  { repo: 'obs-retro-tv', label: 'Caja de voz K2I', label_en: 'K2I voice box', type: 'continuous',
-    files: ['k2i-voicebox.shader'] },
+  { repo: 'obs-retro-tv', label: 'Túnel del tiempo', label_en: 'Time tunnel', type: 'sequence', duration: 8, files: ['tunel.shader', 'time-tunnel.shader'] },
+  { repo: 'obs-retro-tv', label: 'Dimensión', label_en: 'Dimension', type: 'sequence', duration: 10, files: ['dimension.shader'] },
+  { repo: 'obs-retro-tv', label: 'Teletransportador', label_en: 'Teleporter', type: 'sequence', duration: 5, files: ['teletransportador.shader', 'teleporter.shader'] },
+  { repo: 'obs-retro-tv', label: 'Emblema', label_en: 'Emblem', type: 'stinger', files: ['emblema.shader', 'emblem.shader'] },
+  { repo: 'obs-retro-tv', label: 'Caja de voz K2I', label_en: 'K2I voice box', type: 'continuous', files: ['k2i-voicebox.shader'] },
 
-  { repo: 'obs-kr36', label: 'Títulos voladores', label_en: 'Flying titles', type: 'sequence', duration: 8,
-    files: ['titulos-voladores.shader', 'flying-titles.shader'] },
-  { repo: 'obs-kr36', label: 'Títulos voladores (huecos)', label_en: 'Flying titles (hollow)', type: 'sequence', duration: 8,
-    files: ['titulos-voladores-hueca.shader', 'flying-titles-hollow.shader'] },
-  { repo: 'obs-kr36', label: 'Títulos voladores R4', label_en: 'Flying titles R4', type: 'sequence', duration: 8,
-    files: ['titulos-voladores-r4.shader', 'flying-titles-r4.shader'] },
+  { repo: 'obs-kr36', label: 'Títulos voladores', label_en: 'Flying titles', type: 'sequence', duration: 8, files: ['titulos-voladores.shader', 'flying-titles.shader'] },
+  { repo: 'obs-kr36', label: 'Títulos voladores (huecos)', label_en: 'Flying titles (hollow)', type: 'sequence', duration: 8, files: ['titulos-voladores-hueca.shader', 'flying-titles-hollow.shader'] },
+  { repo: 'obs-kr36', label: 'Títulos voladores R4', label_en: 'Flying titles R4', type: 'sequence', duration: 8, files: ['titulos-voladores-r4.shader', 'flying-titles-r4.shader'] },
 
-  { repo: 'obs-liquid-glass', label: 'Liquid glass', label_en: 'Liquid glass', type: 'continuous',
-    files: ['liquid-glass.shader'] },
-  { repo: 'obs-liquid-glass', label: 'Liquid glass (forma)', label_en: 'Liquid glass (shape)', type: 'continuous',
-    files: ['liquid-glass-forma.shader', 'liquid-glass-shape.shader'] },
-  { repo: 'obs-liquid-glass', label: 'Liquid glass (lente)', label_en: 'Liquid glass (lens)', type: 'continuous',
-    files: ['liquid-glass-lente.shader'] },
+  { repo: 'obs-liquid-glass', label: 'Liquid glass', label_en: 'Liquid glass', type: 'continuous', files: ['liquid-glass.shader'] },
+  { repo: 'obs-liquid-glass', label: 'Liquid glass (forma)', label_en: 'Liquid glass (shape)', type: 'continuous', files: ['liquid-glass-forma.shader', 'liquid-glass-shape.shader'] },
+  { repo: 'obs-liquid-glass', label: 'Liquid glass (lente)', label_en: 'Liquid glass (lens)', type: 'continuous', files: ['liquid-glass-lente.shader'] },
 
-  { repo: 'obs-modern-tv', label: 'Glitch', label_en: 'Glitch', type: 'continuous',
-    files: ['glitch.shader'] },
-  { repo: 'obs-modern-tv', label: 'Trazo de luz', label_en: 'Light trace', type: 'sequence', duration: 4,
-    files: ['trazo-de-luz.shader', 'light-trace.shader'] },
-  { repo: 'obs-modern-tv', label: 'Gargantúa', label_en: 'Gargantua', type: 'continuous',
-    files: ['gargantua.shader'] },
-  { repo: 'obs-modern-tv', label: 'Hongo', label_en: 'Fungus', type: 'sequence', duration: 10,
-    files: ['hongo.shader', 'fungus.shader'] },
-  { repo: 'obs-modern-tv', label: 'Hongo (transición)', label_en: 'Fungus (transition)', type: 'stinger',
-    files: ['hongo-transicion.shader', 'fungus-transition.shader'] },
-  { repo: 'obs-modern-tv', label: 'Lluvia digital', label_en: 'Digital rain', type: 'continuous',
-    files: ['lluvia-digital.shader', 'digital-rain.shader'] },
+  { repo: 'obs-modern-tv', label: 'Glitch', label_en: 'Glitch', type: 'continuous', files: ['glitch.shader'] },
+  { repo: 'obs-modern-tv', label: 'Trazo de luz', label_en: 'Light trace', type: 'sequence', duration: 4, files: ['trazo-de-luz.shader', 'light-trace.shader'] },
+  { repo: 'obs-modern-tv', label: 'Gargantúa', label_en: 'Gargantua', type: 'continuous', files: ['gargantua.shader'] },
+  { repo: 'obs-modern-tv', label: 'Hongo', label_en: 'Fungus', type: 'sequence', duration: 10, files: ['hongo.shader', 'fungus.shader'] },
+  { repo: 'obs-modern-tv', label: 'Hongo (transición)', label_en: 'Fungus (transition)', type: 'stinger', files: ['hongo-transicion.shader', 'fungus-transition.shader'] },
+  { repo: 'obs-modern-tv', label: 'Lluvia digital', label_en: 'Digital rain', type: 'continuous', files: ['lluvia-digital.shader', 'digital-rain.shader'] },
 
-  { repo: 'light-trace', label: 'Trazo de luz (plugin)', label_en: 'Light Trace (plugin)', type: 'sequence', duration: 3,
-    kinds: ['light_trace_filter'] },
-  { repo: 'live-glass', label: 'Vidrio vivo (plugin)', label_en: 'Live Glass (plugin)', type: 'continuous',
-    kinds: ['live_glass_filter'] },
-  { repo: 'jjanamorphic-lens', label: 'JJAnamorphic Lens (plugin)', label_en: 'JJAnamorphic Lens (plugin)',
-    type: 'sequence', duration: 4, kinds: ['jjanamorphic_lens_filter'] },
+  { repo: 'light-trace', label: 'Trazo de luz (plugin)', label_en: 'Light Trace (plugin)', type: 'sequence', duration: 3, kinds: ['light_trace_filter'] },
 
-  { repo: 'obs-shader-dock', label: 'Perspectiva', label_en: 'Perspective', type: 'corners',
-    files: ['perspectiva.shader', 'perspective.shader'] },
+  { repo: 'live-glass', label: 'Vidrio vivo (plugin)', label_en: 'Live Glass (plugin)', type: 'continuous', kinds: ['live_glass_filter'] },
+
+  { repo: 'jjanamorphic-lens', label: 'JJAnamorphic Lens (plugin)', label_en: 'JJAnamorphic Lens (plugin)', type: 'sequence', duration: 4, kinds: ['jjanamorphic_lens_filter'] },
+
+  { repo: 'obs-shader-dock', label: 'Perspectiva', label_en: 'Perspective', type: 'corners', files: ['perspectiva.shader', 'perspective.shader'] },
 ];
